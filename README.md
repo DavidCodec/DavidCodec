@@ -10,4 +10,4 @@ Before that I worked at Solware on SolHub, a medical-lab SaaS used by 130+ peopl
 
 I work with React, React Native (Expo), Next.js, TypeScript, Supabase and PostgreSQL.
 
-[davidcodec.vercel.app](https://davidcodec.vercel.app) · [LinkedIn](https://www.linkedin.com/in/george05v/) · georgevargas868@gmail.com
+[georgevargas.com](https://georgevargas.com) · [LinkedIn](https://www.linkedin.com/in/george05v/) · georgevargas868@gmail.com
